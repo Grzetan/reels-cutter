@@ -25,7 +25,6 @@ function parseEnvFile(filePath) {
 
 export function loadEnv(rolkiRoot) {
   parseEnvFile(path.join(rolkiRoot, ".env"));
-  parseEnvFile(path.resolve(rolkiRoot, "..", ".env.shared"));
 }
 
 export function requireEnv(name) {

@@ -1,8 +1,13 @@
+---
+name: edit-reel
+description: Dodawanie w Remotion zdjęć, animacji i ikonek do już pociętej rolki z napisami (out/<nazwa>.mp4). Użyj, gdy użytkownik prosi o edycję lub wzbogacenie pociętego filmu.
+---
+
 twoim zadaniem jest zmontowanie rolki na ig/tiktok
 
-Rolka ma juz napisy i jest pocięta tytul filmiku to `lean.mp4` masz tez transkrypcje pod ta sama nazwa zeby bylo ci latwiej montowac.
+Rolka ma juz napisy i jest pocięta (skill `cut-reel`): to `out/<nazwa>.mp4`. Transkrypcja z timestampami dla pociętego filmu jest w `work/<nazwa>/cuts.json` (pole `keptWords`), zeby bylo ci latwiej montowac. Gotowy film z dodatkami zapisz jako `out/<nazwa>-final.mp4`.
 
-Chce zeby do tej rolki dodac jakies dodatkowe informacje jako zdjecia / animacje / ikonki ktora poprawiaja watch time. Dodawanie tych animacji lub ikonek luz zdjec masz zrobic za pomoca remotion w `rolki`, mozesz uzywac poprzednich projektow jesli jest tam cos usefull lub stworzyc nowy.
+Chce zeby do tej rolki dodac jakies dodatkowe informacje jako zdjecia / animacje / ikonki ktora poprawiaja watch time. Dodawanie tych animacji lub ikonek luz zdjec masz zrobic za pomoca remotion (`src/`), mozesz uzywac poprzednich projektow jesli jest tam cos usefull lub stworzyc nowy.
 
 Ten baner w ktorym beda sie wyswietlac te wszystkie rzeczy ma byc tak w 1/3 ekranu od gory a szerokosciowo bez znaczenia ale ma zostac jakis padding.
 

@@ -1,9 +1,14 @@
+---
+name: cut-reel
+description: Cięcie surowego nagrania w rolkę na IG/TikTok z napisami. Użyj, gdy użytkownik prosi, żeby zmontować lub pociąć filmik bazowy (np. „zmontuj mi rolkę <nazwa>”, „potnij mi ten filmik”). Wynik trafia do out/<nazwa>.mp4.
+---
+
 # Montaż rolki (instrukcja dla agenta)
 
-Gdy użytkownik prosi o zmontowanie rolki (np. „zmontuj mi rolkę `<nazwa>`”), wykonaj po kolei poniższe kroki w folderze `rolki/`.
+Gdy użytkownik prosi o zmontowanie rolki (np. „zmontuj mi rolkę `<nazwa>`”), wykonaj po kolei poniższe kroki w głównym katalogu repo.
 
 ## Krok 1: Znajdź plik wejściowy
-Szukaj pliku `<nazwa>.mp4` w `rolki/input/` (albo użyj ścieżki podanej przez użytkownika).
+Szukaj pliku `<nazwa>.mp4` w `input/` (albo użyj ścieżki podanej przez użytkownika).
 
 ## Krok 2: Transkrypcja przez Soniox
 Uruchom:
@@ -12,7 +17,7 @@ Uruchom:
 node scripts/transcribe.mjs input/<nazwa>.mp4
 ```
 
-Skrypt wczyta `SONIOX_API_KEY` z `rolki/.env` lub `../.env.shared` i zapisze:
+Skrypt wczyta `SONIOX_API_KEY` z `.env` i zapisze:
 - `work/<nazwa>/transcript.txt` — ponumerowana transkrypcja (`[id] słowo`) z zaznaczonymi pauzami `[PAUSE Xs]`
 - `work/<nazwa>/transcript.json` — dokładne timestampy słów
 
